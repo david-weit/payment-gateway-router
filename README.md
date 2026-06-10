@@ -1,2 +1,5 @@
-# payment-gateway-router
-different pay method gateway router
+你好世界！
+
+这是一个用于支付网关系统的项目。
+
+date 2026.6.10, wwww
